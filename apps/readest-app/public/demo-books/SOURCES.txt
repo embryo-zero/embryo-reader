@@ -1,0 +1,4 @@
+Sample books shown in a new Embryo Reader library. Public-domain Feedbooks editions (texts from Project Gutenberg
+and the University of Adelaide), first fetched 2026-12-14 from Readest's sample shelf and now served by our own
+server, so a new reader contacts nobody else. The two Chinese sample books upstream uses are left out
+(modern publishers' editions, rights not confirmed).
